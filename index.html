@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>위시웨이브</title>
+  <meta name="description" content="경기도 남양주시 다산동 발달장애인 활동서비스 제공기관 위시웨이브. 성인 주간활동서비스(132·176시간), 청소년 방과후활동서비스(66시간) 바우처 전액 지원 기관. 상담 031-522-4035" />
+  <meta name="keywords" content="위시웨이브, 남양주 위시웨이브, 남양주 발달장애인 주간활동, 다산동 방과후활동서비스, 발달장애인 바우처" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="위시웨이브 | 남양주 다산동 발달장애인 활동서비스" />
+  <meta property="og:description" content="성인 주간활동·청소년 방과후활동 바우처 제공기관. 소득 무관 본인부담금 0원, 소그룹 맞춤 수업 운영." />
+  <!-- 네이버 서치어드바이저 소유확인 메타태그 자리 -->
+  <!-- <meta name="naver-site-verification" content="여기에_서치어드바이저_인증코드_입력" /> -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "위시웨이브",
+    "alternateName": ["위시웨이브 발달장애인 활동서비스센터", "위시웨이브 사회적협동조합"],
+    "telephone": "+82-31-522-4035",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "다산중앙로82번안길 22-36, 1층",
+      "addressLocality": "남양주시",
+      "addressRegion": "경기도",
+      "addressCountry": "KR"
+    },
+    "openingHours": "Mo-Fr 09:00-18:00"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #FDF8F2;
+      --surface: #FFFFFF;
+      --surface-soft: #F9F0E4;
+      --text: #35271F;
+      --text-muted: #725F53;
+      --primary: #C4683B;
+      --primary-dark: #9F4C24;
+      --primary-light: #FCECE2;
+      --accent: #DF9537;
+      --border: #EDE0D2;
+      --shadow: 0 10px 26px rgba(105, 62, 35, 0.07);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1B1512;
+        --surface: #251D19;
+        --surface-soft: #2F2520;
+        --text: #F7EFE9;
+        --text-muted: #C2B0A4;
+        --primary: #E0875A;
+        --primary-dark: #C4683B;
+        --primary-light: #3A271E;
+        --accent: #F0AC54;
+        --border: #3E3029;
+        --shadow: 0 10px 26px rgba(0, 0, 0, 0.32);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 18px 16px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #D27747 0%, #B4562C 100%);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 26px 22px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    @media (min-width: 700px) {
+      .hero {
+        grid-template-columns: 1.15fr 0.85fr;
+        padding: 32px 28px;
+      }
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      font-size: clamp(23px, 4.4vw, 32px);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      font-size: 15px;
+      opacity: 0.95;
+      margin-bottom: 20px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-img {
+      width: 100%;
+      border-radius: 18px;
+      display: block;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 17px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-white {
+      background: #FFFDF9;
+      color: #9F4C24;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.38);
+    }
+
+    /* Section */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-sub {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* Service Cards */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+    }
+
+    .service-card {
+      background: var(--surface-soft);
+      border-radius: 16px;
+      padding: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .service-tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      background: var(--primary-light);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .service-tag {
+        color: var(--primary);
+      }
+    }
+
+    .service-card h3 {
+      font-size: 17px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .service-list {
+      list-style: none;
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .service-list li {
+      margin-bottom: 6px;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .service-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .free-banner {
+      margin-top: 14px;
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border-radius: 14px;
+      padding: 13px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .free-banner {
+        color: var(--primary);
+      }
+    }
+
+    /* Program Pillar & Gallery */
+    .pillar-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .pillar {
+      padding: 14px 15px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .pillar strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+      color: var(--text);
+    }
+
+    .pillar span {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .gallery-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 600px) {
+      .gallery-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .img-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .img-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .img-caption {
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    /* Steps + Counsel Image */
+    .steps-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (min-width: 680px) {
+      .steps-wrap {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .step {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+
+    .step-num {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 2px;
+    }
+
+    .step strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 3px;
+    }
+
+    .step p {
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      align-items: center;
+    }
+
+    @media (min-width: 640px) {
+      .contact-grid {
+        grid-template-columns: 1fr auto;
+      }
+    }
+
+    .info-row {
+      font-size: 14.5px;
+      margin-bottom: 8px;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .info-label {
+      font-weight: 700;
+      color: var(--text-muted);
+      min-width: 78px;
+    }
+
+    .qr-box {
+      text-align: center;
+      background: #FFFFFF;
+      padding: 12px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      width: 150px;
+      margin: 0 auto;
+    }
+
+    .qr-box img {
+      width: 118px;
+      height: 118px;
+      display: block;
+      margin: 0 auto 6px;
+    }
+
+    .qr-box span {
+      font-size: 12px;
+      font-weight: 700;
+      color: #35271F;
+    }
+
+    .links-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .link-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div>
+        <div class="hero-badge">경기도 남양주시 다산동 · 바우처 제공기관</div>
+        <h1>위시웨이브<br />발달장애인 활동서비스센터</h1>
+        <p>
+          따뜻한 돌봄과 소그룹 참여형 수업을 통해
+          우리 아이와 가족의 즐거운 일상, 자립의 걸음을 함께합니다.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-white" href="tel:031-522-4035">📞 전화 상담 031-522-4035</a>
+          <a class="btn btn-outline" href="https://blog.naver.com/wishwave5224035" target="_blank" rel="noopener">📝 공식 블로그 보기</a>
+        </div>
+      </div>
+      <img class="hero-img" src="hero-warm.png" alt="지역사회 산책과 소통을 함께하는 따뜻한 활동 일러스트" />
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">🌻 제공 서비스 안내</h2>
+      <p class="section-sub">보건복지부 2026년 발달장애인 활동서비스 지침 기준으로 운영됩니다.</p>
+
+      <div class="grid-2">
+        <article class="service-card">
+          <span class="service-tag">성인 · 만 18세 이상</span>
+          <h3>주간활동서비스</h3>
+          <ul class="service-list">
+            <li><strong>대상:</strong> 만 18세 이상 등록 지적·자폐성 장애인</li>
+            <li><strong>기본형:</strong> 월 132시간 (활동지원 차감 없음)</li>
+            <li><strong>확장형:</strong> 월 176시간 (활동지원 월 22시간 조정)</li>
+          </ul>
+        </article>
+
+        <article class="service-card">
+          <span class="service-tag">청소년 · 만 6세~18세 미만</span>
+          <h3>방과후활동서비스</h3>
+          <ul class="service-list">
+            <li><strong>대상:</strong> 만 6세 이상 ~ 18세 미만 등록 지적·자폐성 장애인 (만 18세 이상 재학생 포함)</li>
+            <li><strong>제공시간:</strong> 월 66시간 (초등 입학 전 1월 이용 가능)</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="free-banner">
+        가구 소득 수준과 무관하게 신청 가능 · 바우처 전액 지원 (본인부담금 0원)
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">🎨 위시웨이브 소그룹 맞춤 수업</h2>
+      <p class="section-sub">획일적인 보호가 아닌, 당사자의 관심사와 욕구에 맞춘 따뜻한 소그룹 활동을 지원합니다.</p>
+
+      <div class="pillar-grid">
+        <div class="pillar">
+          <strong>① 운동·신체 활동</strong>
+          <span>기초 체력, 스트레칭, 산책 등 활기찬 일상을 돕는 신체 활동</span>
+        </div>
+        <div class="pillar">
+          <strong>② 문화·창의 활동</strong>
+          <span>미술, 음악, 공예 등 오감을 활용해 성취감을 키우는 표현 수업</span>
+        </div>
+        <div class="pillar">
+          <strong>③ 자립·지역사회 체험</strong>
+          <span>동네 카페·마트·문화시설 이용 등 지역사회와 어울리는 경험</span>
+        </div>
+      </div>
+
+      <div class="gallery-2">
+        <div class="img-card">
+          <img src="program.png" alt="소그룹 미술·창의 활동 일러스트" />
+          <div class="img-caption">소그룹 참여형 문화·창의 수업</div>
+        </div>
+        <div class="img-card">
+          <img src="outdoor-warm.png" alt="동네 카페·지역사회 체험 활동 일러스트" />
+          <div class="img-caption">지역사회 체험 및 자립생활 훈련</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">🤝 이용 신청 절차</h2>
+      <p class="section-sub">바우처 신청 전이라도 센터와 먼저 편하게 상담하실 수 있습니다.</p>
+
+      <div class="steps-wrap">
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">STEP 01</div>
+            <strong>행정복지센터·복지로 신청</strong>
+            <p>주소지 읍·면·동 행정복지센터 방문 또는 복지로 온라인 신청</p>
+          </div>
+          <div class="step">
+            <div class="step-num">STEP 02</div>
+            <strong>수급자격 결정 (2~4주)</strong>
+            <p>시·군·구 심사를 거쳐 이용 시간 및 바우처 자격 결정</p>
+          </div>
+          <div class="step">
+            <div class="step-num">STEP 03</div>
+            <strong>위시웨이브 상담·이용</strong>
+            <p>이용자 성향과 실비 기준을 안내한 뒤 소그룹 배정 및 시작</p>
+          </div>
+        </div>
+        <div class="img-card">
+          <img src="counsel.png" alt="보호자와 편안하게 상담하는 사회복지사 일러스트" />
+          <div class="img-caption">이용 전 1:1 맞춤 상담 진행</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">📍 오시는 길 및 상담 안내</h2>
+      <p class="section-sub">2027년 신규 이용자 수시 상담 중입니다.</p>
+
+      <div class="contact-grid">
+        <div>
+          <div class="info-row"><span class="info-label">기관명</span><span>위시웨이브 (발달장애인 주간·방과후활동서비스 제공기관)</span></div>
+          <div class="info-row"><span class="info-label">주소</span><span>경기도 남양주시 다산중앙로82번안길 22-36, 1층 (다산동)</span></div>
+          <div class="info-row"><span class="info-label">전화 상담</span><span>031-522-4035 / 0507-1346-4035</span></div>
+          <div class="info-row"><span class="info-label">카톡 상담</span><span>010-3943-4035 (또는 오른쪽 QR 스캔)</span></div>
+          <div class="links-row">
+            <a class="link-chip" href="https://pcmap.place.naver.com/place/2038570275/home" target="_blank" rel="noopener">🗺️ 네이버 플레이스</a>
+            <a class="link-chip" href="https://blog.naver.com/wishwave5224035" target="_blank" rel="noopener">📝 네이버 블로그</a>
+            <a class="link-chip" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">🏛️ 복지로 신청</a>
+          </div>
+        </div>
+        <div class="qr-box">
+          <img src="kakao-qr.jpg" alt="위시웨이브 카카오톡 상담 QR코드" />
+          <span>카카오톡 빠른 상담</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      위시웨이브 · 사업자등록번호: 716-99-01850 · 위시웨이브(WISHWAVE)사회적협동조합 · 고유번호: 265-82-00656 · 대표자: 황도균<br />
+      경기도 남양주시 다산중앙로82번안길 22-36, 1층 · 031-522-4035
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://skinbalance00-maker.github.io/wishwave/sitemap.xml
