@@ -457,12 +457,162 @@
       font-weight: 600;
     }
 
+    /* 공익법인 투명성 공시 */
+    .notice-box {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .notice-box {
+        color: var(--primary);
+      }
+    }
+
+    .notice-box strong {
+      font-weight: 800;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-soft);
+      margin-bottom: 4px;
+    }
+
+    .disclosure-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 460px;
+    }
+
+    .disclosure-table caption {
+      caption-side: top;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 12px 14px 8px;
+    }
+
+    .disclosure-table th,
+    .disclosure-table td {
+      padding: 10px 13px;
+      text-align: left;
+      vertical-align: top;
+      border-top: 1px solid var(--border);
+    }
+
+    .disclosure-table thead th {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+      font-size: 12.5px;
+      font-weight: 800;
+      border-top: none;
+      white-space: nowrap;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .disclosure-table thead th {
+        color: var(--primary);
+      }
+    }
+
+    .disclosure-table td {
+      color: var(--text-muted);
+    }
+
+    .disclosure-table td:first-child {
+      color: var(--text);
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .disclosure-h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      margin: 22px 0 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .disclosure-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .report-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+    }
+
+    .report-card {
+      display: block;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 15px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .report-card strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 3px;
+    }
+
+    .report-card span {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .report-card em {
+      display: block;
+      font-style: normal;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-top: 6px;
+      word-break: break-all;
+    }
+
+    .report-footnote {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+
     footer {
       text-align: center;
       font-size: 12.5px;
       color: var(--text-muted);
       margin-top: 12px;
       line-height: 1.6;
+    }
+
+    footer a {
+      color: var(--primary-dark);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      footer a {
+        color: var(--primary);
+      }
     }
   </style>
 </head>
@@ -588,6 +738,7 @@
             <a class="link-chip" href="https://pcmap.place.naver.com/place/2038570275/home" target="_blank" rel="noopener">🗺️ 네이버 플레이스</a>
             <a class="link-chip" href="https://blog.naver.com/wishwave5224035" target="_blank" rel="noopener">📝 네이버 블로그</a>
             <a class="link-chip" href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">🏛️ 복지로 신청</a>
+            <a class="link-chip" href="#disclosure">📋 공익법인 공시·기부금 내역</a>
           </div>
         </div>
         <div class="qr-box">
@@ -597,9 +748,92 @@
       </div>
     </section>
 
+    <section class="section" id="disclosure">
+      <h2 class="section-title">🏛️ 공익법인 투명성 공시</h2>
+      <p class="section-sub">연간 기부금 모금액 및 활용실적 공개</p>
+
+      <div class="notice-box">
+        위시웨이브 사회적협동조합은 <strong>2026년 7월 27일 설립된 신설 사회적협동조합</strong>으로,
+        공익법인 지정 이후 연간 기부금 모금액 및 활용실적을 <strong>매년 3월 말까지 이 페이지에 투명하게 공개</strong>할 예정입니다.
+        현재는 공익법인 지정 및 기부금 모금 개시 전으로, 공개할 기부금 모금액과 활용실적이 없습니다.
+        「법인세법 시행령」상 공익법인(구 지정기부금단체) 지정 요건에 따라 기부금 모금액이 없는 경우에도 매년 공개합니다.
+      </div>
+
+      <div class="pillar-grid">
+        <div class="pillar">
+          <strong>법인명</strong>
+          <span>위시웨이브(WISHWAVE) 사회적협동조합</span>
+        </div>
+        <div class="pillar">
+          <strong>고유번호</strong>
+          <span>265-82-00656</span>
+        </div>
+        <div class="pillar">
+          <strong>설립인가일</strong>
+          <span>2026년 7월 27일</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="disclosure-table">
+          <caption>연간 기부금 모금액 및 활용실적 공개 현황 (사업연도 종료 후 4개월 이내, 매년 3월 말까지 공개)</caption>
+          <thead>
+            <tr>
+              <th scope="col">사업연도</th>
+              <th scope="col">기부금 모금액</th>
+              <th scope="col">활용실적(고유목적사업 집행)</th>
+              <th scope="col">공개 여부</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2026</td>
+              <td>모금 없음 (2026. 7. 27. 설립, 공익법인 지정 전)</td>
+              <td>해당 없음</td>
+              <td>공익법인 지정 후 공개 예정</td>
+            </tr>
+            <tr>
+              <td>2027 이후</td>
+              <td>매년 3월 말까지 공개</td>
+              <td>매년 3월 말까지 공개</td>
+              <td>이 페이지에 게시</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="disclosure-h3">📣 공익위반 제보</h3>
+      <p class="disclosure-text">
+        위시웨이브의 공익위반사항(목적 외 사업, 회계·기부금 부정 사용, 세법 위반 등)을 발견하신 경우
+        아래 관리·감독기관의 공식 창구로 제보하실 수 있습니다. 제보자 신분은 관련 법령에 따라 보호됩니다.
+      </p>
+
+      <div class="report-list">
+        <a class="report-card" href="https://www.clean.go.kr/" target="_blank" rel="noopener noreferrer">
+          <strong>국민권익위원회 청렴포털</strong>
+          <span>부패·공익신고 접수 (대표전화 1398)</span>
+          <em>www.clean.go.kr</em>
+        </a>
+        <a class="report-card" href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=109155" target="_blank" rel="noopener noreferrer">
+          <strong>국세청 탈세제보</strong>
+          <span>공익법인 목적 외 자산사용·세법 위반 제보 (국번없이 126)</span>
+          <em>www.nts.go.kr</em>
+        </a>
+        <a class="report-card" href="https://www.mohw.go.kr/menu.es?mid=a10204010000" target="_blank" rel="noopener noreferrer">
+          <strong>보건복지부 부정비리·공익신고센터</strong>
+          <span>보건복지 분야 공익신고 (보건복지상담센터 129)</span>
+          <em>www.mohw.go.kr</em>
+        </a>
+      </div>
+
+      <p class="report-footnote">
+        ※ 위 링크는 공익위반사항 관리·감독기관이 개설한 공식 홈페이지로, 「법인세법 시행령」상 공익법인 지정 요건에 따라 이 페이지와 연결되어 있습니다.
+      </p>
+    </section>
+
     <footer>
       위시웨이브 · 사업자등록번호: 716-99-01850 · 위시웨이브(WISHWAVE)사회적협동조합 · 고유번호: 265-82-00656 · 대표자: 황도균<br />
-      경기도 남양주시 다산중앙로82번안길 22-36, 1층 · 031-522-4035
+      경기도 남양주시 다산중앙로82번안길 22-36, 1층 · 031-522-4035 · <a href="#disclosure">공익법인 공시·공익위반 제보 안내</a>
     </footer>
   </div>
 </body>
